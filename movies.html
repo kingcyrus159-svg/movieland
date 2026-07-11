@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Browse thousands of movies on MovieBase. Filter by genre, year, rating and more.">
+  <title>Movies – MovieBase</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">Movie<span>Base</span></a>
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="movies.html" class="nav-link active">Movies</a></li>
+        <li><a href="tvshows.html" class="nav-link">TV Shows</a></li>
+        <li><a href="index.html#genres" class="nav-link">Genres</a></li>
+        <li><a href="index.html#celebrities" class="nav-link">Celebrities</a></li>
+        <li><a href="index.html#trending" class="nav-link">Trending</a></li>
+        <li><a href="index.html#upcoming" class="nav-link">Upcoming</a></li>
+      </ul>
+      <div class="nav-actions">
+        <div class="nav-search">
+          <input type="text" placeholder="Search movies...">
+          <i class="fas fa-search nav-search-icon"></i>
+        </div>
+        <a href="watchlist.html" class="nav-icon-btn" title="Watchlist"><i class="fas fa-bookmark"></i></a>
+        <a href="#" class="nav-icon-btn" title="Favorites"><i class="fas fa-heart"></i></a>
+        <div class="nav-auth">
+          <a href="login.html" class="btn btn-outline">Login</a>
+          <a href="signup.html" class="btn btn-primary">Sign Up</a>
+        </div>
+        <button class="mobile-toggle" id="mobileToggle" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Page Header -->
+  <section class="page-hero">
+    <div class="container">
+      <h1>Movies</h1>
+      <p>Discover thousands of movies from all around the world</p>
+    </div>
+  </section>
+
+  <!-- Filters -->
+  <section class="section" style="padding-top: 0;">
+    <div class="container">
+      <div class="search-filters">
+        <select class="filter-select">
+          <option>All Genres</option>
+          <option>Action</option>
+          <option>Comedy</option>
+          <option>Drama</option>
+          <option>Horror</option>
+          <option>Sci-Fi</option>
+          <option>Thriller</option>
+          <option>Romance</option>
+        </select>
+        <select class="filter-select">
+          <option>All Years</option>
+          <option>2024</option>
+          <option>2023</option>
+          <option>2022</option>
+          <option>2021</option>
+          <option>2020</option>
+        </select>
+        <select class="filter-select">
+          <option>Any Rating</option>
+          <option>9+ Excellent</option>
+          <option>8+ Great</option>
+          <option>7+ Good</option>
+          <option>6+ Average</option>
+        </select>
+        <select class="filter-select">
+          <option>Sort: Popular</option>
+          <option>Highest Rated</option>
+          <option>Newest First</option>
+          <option>Oldest First</option>
+          <option>A-Z</option>
+        </select>
+      </div>
+
+      <p class="search-results-info">Showing <strong>1-20</strong> of <strong>2,847</strong> movies</p>
+
+      <div class="movies-grid">
+        <div class="movie-card">
+          <div class="movie-poster">
+            <span class="movie-quality">4K</span>
+            <span class="movie-rating"><i class="fas fa-star"></i> 8.2</span>
+            <img src="https://image.tmdb.org/t/p/w500/8Gxv8gSFCU0XGDykEGv7zR1n2ua.jpg" alt="Oppenheimer" loading="lazy">
+            <div class="movie-overlay">
+              <div class="movie-overlay-title">Oppenheimer</div>
+              <div class="movie-overlay-meta">2023 • 3h 0m</div>
+              <div class="movie-overlay-actions">
+                <a href="movie-details.html" class="btn-icon"><i class="fas fa-info"></i></a>
+                <button class="btn-icon"><i class="fas fa-bookmark"></i></button>
+                <button class="btn-icon"><i class="fas fa-heart"></i></button>
+              </div>
+            </div>
+          </div>
+          <div class="movie-info">
+            <h3 class="movie-title">Oppenheimer</h3>
+            <div class="movie-meta"><span class="movie-year">2023</span><span>Drama</span></div>
+          </div>
+        </div>
+        <div class="movie-card">
+          <div class="movie-poster">
+            <span class="movie-quality">HD</span>
+            <span class="movie-rating"><i class="fas fa-star"></i> 7.8</span>
+            <img src="https://image.tmdb.org/t/p/w500/8Vt6mWERfuy4Of61Tvj5YjTrsTs.jpg" alt="Dune Part Two" loading="lazy">
+            <div class="movie-overlay">
+              <div class="movie-overlay-title">Dune: Part Two</div>
+              <div class="movie-overlay-meta">2024 • 2h 46m</div>
+              <div class="movie-overlay-actions">
+                <a href="movie-details.html" class="btn-icon"><i class="fas fa-info"></i></a>
+                <button class="btn-icon"><i class="fas fa-bookmark"></i></button>
+                <button class="btn-icon"><i class="fas fa-heart"></i></button>
+              </div>
+            </div>
+          </div>
+          <div class="movie-info">
+            <h3 class="movie-title">Dune: Part Two</h3>
+            <div class="movie-meta"><span class="movie-year">2024</span><span>Sci-Fi</span></div>
+          </div>
+        </div>
+        <div class="movie-card">
+          <div class="movie-poster">
+            <span class="movie-quality">HD</span>
+            <span class="movie-rating"><i class="fas fa-star"></i> 8.5</span>
+            <img src="https://image.tmdb.org/t/p/w500/q719jXXEzOoYaps6babgKnONONX.jpg" alt="The Dark Knight" loading="lazy">
+            <div class="movie-overlay">
+              <div class="movie-overlay-title">The Dark Knight</div>
+              <div class="movie-overlay-meta">2008 • 2h 32m</div>
+              <div class="movie-overlay-actions">
+                <a href="movie-details.html" class="btn-icon"><i class="fas fa-info"></i></a>
+                <button class="btn-icon"><i class="fas fa-bookmark"></i></button>
+                <button class="btn-icon"><i class="fas fa-heart"></i></button>
+              </div>
+            </div>
+          </div>
+          <div class="movie-info">
+            <h3 class="movie-title">The Dark Knight</h3>
+            <div class="movie-meta"><span class="movie-year">2008</span><span>Action</span></div>
+          </div>
+        </div>
+        <div class="movie-card">
+          <div class="movie-poster">
+            <span class="movie-quality">4K</span>
+            <span class="movie-rating"><i class="fas fa-star"></i> 9.0</span>
+            <img src="https://image.tmdb.org/t/p/w500/rSPw7tgCH9c6NqICZef4kZjFOQ5.jpg" alt="Shawshank" loading="lazy">
+            <div class="movie-overlay">
+              <div class="movie-overlay-title">The Shawshank Redemption</div>
+              <div class="movie-overlay-meta">1994 • 2h 22m</div>
+              <div class="movie-overlay-actions">
+                <a href="movie-details.html" class="btn-icon"><i class="fas fa-info"></i></a>
+                <button class="btn-icon"><i class="fas fa-bookmark"></i></button>
+                <button class="btn-icon"><i class="fas fa-heart"></i></button>
+              </div>
+            </div>
+          </div>
+          <div class="movie-info">
+            <h3 class="movie-title">The Shawshank Redemption</h3>
+            <div class="movie-meta"><span class="movie-year">1994</span><span>Drama</span></div>
+          </div>
+        </div>
+        <div class="movie-card">
+          <div class="movie-poster">
+            <span class="movie-quality">HD</span>
+            <span class="movie-rating"><i class="fas fa-star"></i> 8.7</span>
+            <img src="https://image.tmdb.org/t/p/w500/3bhkrj58Vtu7enYsRolD1fZdja1.jpg" alt="The Godfather" loading="lazy">
+            <div class="movie-overlay">
+              <div class="movie-overlay-title">The Godfather</div>
+              <div class="movie-overlay-meta">1972 • 2h 55m</div>
+              <div class="movie-overlay-actions">
+                <a href="movie-details.html" class="btn-icon"><i class="fas fa-info"></i></a>
+                <button class="btn-icon"><i class="fas fa-bookmark"></i></button>
+                <button class="btn-icon"><i class="fas fa-heart"></i></button>
+              </div>
+            </div>
+          </div>
+          <div class="movie-info">
+            <h3 class="movie-title">The Godfather</h3>
+            <div class="movie-meta"><span class="movie-year">1972</span><span>Crime</span></div>
+          </div>
+        </div>
+        <div class="movie-card">
+          <div class="movie-poster">
+            <span class="movie-quality">4K</span>
+            <span class="movie-rating"><i class="fas fa-star"></i> 8.9</span>
+            <img src="https://image.tmdb.org/t/p/w500/39wmItIWsg5sZMyRUHLkWBcuVCM.jpg" alt="Interstellar" loading="lazy">
+            <div class="movie-overlay">
+              <div class="movie-overlay-title">Interstellar</div>
+              <div class="movie-overlay-meta">2014 • 2h 49m</div>
+              <div class="movie-overlay-actions">
+                <a href="movie-details.html" class="btn-icon"><i class="fas fa-info"></i></a>
+                <button class="btn-icon"><i class="fas fa-bookmark"></i></button>
+                <button class="btn-icon"><i class="fas fa-heart"></i></button>
+              </div>
+            </div>
+          </div>
+          <div class="movie-info">
+            <h3 class="movie-title">Interstellar</h3>
+            <div class="movie-meta"><span class="movie-year">2014</span><span>Sci-Fi</span></div>
+          </div>
+        </div>
+        <div class="movie-card">
+          <div class="movie-poster">
+            <span class="movie-quality">HD</span>
+            <span class="movie-rating"><i class="fas fa-star"></i> 7.9</span>
+            <img src="https://image.tmdb.org/t/p/w500/vZloFAK7NmvMGKE7VkF5UHaz0I.jpg" alt="John Wick 4" loading="lazy">
+            <div class="movie-overlay">
+              <div class="movie-overlay-title">John Wick: Chapter 4</div>
+              <div class="movie-overlay-meta">2023 • 2h 49m</div>
+              <div class="movie-overlay-actions">
+                <a href="movie-details.html" class="btn-icon"><i class="fas fa-info"></i></a>
+                <button class="btn-icon"><i class="fas fa-bookmark"></i></button>
+                <button class="btn-icon"><i class="fas fa-heart"></i></button>
+              </div>
+            </div>
+          </div>
+          <div class="movie-info">
+            <h3 class="movie-title">John Wick: Chapter 4</h3>
+            <div class="movie-meta"><span class="movie-year">2023</span><span>Action</span></div>
+          </div>
+        </div>
+        <div class="movie-card">
+          <div class="movie-poster">
+            <span class="movie-quality">HD</span>
+            <span class="movie-rating"><i class="fas fa-star"></i> 7.5</span>
+            <img src="https://image.tmdb.org/t/p/w500/kDp1vUBnMpe8ak4rjgl3cLELqjU.jpg" alt="Barbie" loading="lazy">
+            <div class="movie-overlay">
+              <div class="movie-overlay-title">Barbie</div>
+              <div class="movie-overlay-meta">2023 • 1h 54m</div>
+              <div class="movie-overlay-actions">
+                <a href="movie-details.html" class="btn-icon"><i class="fas fa-info"></i></a>
+                <button class="btn-icon"><i class="fas fa-bookmark"></i></button>
+                <button class="btn-icon"><i class="fas fa-heart"></i></button>
+              </div>
+            </div>
+          </div>
+          <div class="movie-info">
+            <h3 class="movie-title">Barbie</h3>
+            <div class="movie-meta"><span class="movie-year">2023</span><span>Comedy</span></div>
+          </div>
+        </div>
+        <div class="movie-card">
+          <div class="movie-poster">
+            <span class="movie-quality">HD</span>
+            <span class="movie-rating"><i class="fas fa-star"></i> 8.6</span>
+            <img src="https://image.tmdb.org/t/p/w500/d5iIlFn5s0ImszYzBPb8JPIfbXD.jpg" alt="Pulp Fiction" loading="lazy">
+            <div class="movie-overlay">
+              <div class="movie-overlay-title">Pulp Fiction</div>
+              <div class="movie-overlay-meta">1994 • 2h 34m</div>
+              <div class="movie-overlay-actions">
+                <a href="movie-details.html" class="btn-icon"><i class="fas fa-info"></i></a>
+                <button class="btn-icon"><i class="fas fa-bookmark"></i></button>
+                <button class="btn-icon"><i class="fas fa-heart"></i></button>
+              </div>
+            </div>
+          </div>
+          <div class="movie-info">
+            <h3 class="movie-title">Pulp Fiction</h3>
+            <div class="movie-meta"><span class="movie-year">1994</span><span>Crime</span></div>
+          </div>
+        </div>
+        <div class="movie-card">
+          <div class="movie-poster">
+            <span class="movie-quality">4K</span>
+            <span class="movie-rating"><i class="fas fa-star"></i> 8.0</span>
+            <img src="https://image.tmdb.org/t/p/w500/qhb1qOilapbapxWQn9jtRCMwXJF.jpg" alt="Killers of the Flower Moon" loading="lazy">
+            <div class="movie-overlay">
+              <div class="movie-overlay-title">Killers of the Flower Moon</div>
+              <div class="movie-overlay-meta">2023 • 3h 26m</div>
+              <div class="movie-overlay-actions">
+                <a href="movie-details.html" class="btn-icon"><i class="fas fa-info"></i></a>
+                <button class="btn-icon"><i class="fas fa-bookmark"></i></button>
+                <button class="btn-icon"><i class="fas fa-heart"></i></button>
+              </div>
+            </div>
+          </div>
+          <div class="movie-info">
+            <h3 class="movie-title">Killers of the Flower Moon</h3>
+            <div class="movie-meta"><span class="movie-year">2023</span><span>Crime</span></div>
+          </div>
+        </div>
+        <div class="movie-card">
+          <div class="movie-poster">
+            <span class="movie-quality">HD</span>
+            <span class="movie-rating"><i class="fas fa-star"></i> 8.4</span>
+            <img src="https://image.tmdb.org/t/p/w500/s3TBrRGB1iav7gFOCNx3H31MoES.jpg" alt="Fight Club" loading="lazy">
+            <div class="movie-overlay">
+              <div class="movie-overlay-title">Fight Club</div>
+              <div class="movie-overlay-meta">1999 • 2h 19m</div>
+              <div class="movie-overlay-actions">
+                <a href="movie-details.html" class="btn-icon"><i class="fas fa-info"></i></a>
+                <button class="btn-icon"><i class="fas fa-bookmark"></i></button>
+                <button class="btn-icon"><i class="fas fa-heart"></i></button>
+              </div>
+            </div>
+          </div>
+          <div class="movie-info">
+            <h3 class="movie-title">Fight Club</h3>
+            <div class="movie-meta"><span class="movie-year">1999</span><span>Drama</span></div>
+          </div>
+        </div>
+        <div class="movie-card">
+          <div class="movie-poster">
+            <span class="movie-quality">HD</span>
+            <span class="movie-rating"><i class="fas fa-star"></i> 8.1</span>
+            <img src="https://image.tmdb.org/t/p/w500/9gk7adHYeDvHkCSEqAvQNLV5Uge.jpg" alt="The Matrix" loading="lazy">
+            <div class="movie-overlay">
+              <div class="movie-overlay-title">The Matrix</div>
+              <div class="movie-overlay-meta">1999 • 2h 16m</div>
+              <div class="movie-overlay-actions">
+                <a href="movie-details.html" class="btn-icon"><i class="fas fa-info"></i></a>
+                <button class="btn-icon"><i class="fas fa-bookmark"></i></button>
+                <button class="btn-icon"><i class="fas fa-heart"></i></button>
+              </div>
+            </div>
+          </div>
+          <div class="movie-info">
+            <h3 class="movie-title">The Matrix</h3>
+            <div class="movie-meta"><span class="movie-year">1999</span><span>Sci-Fi</span></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Pagination -->
+      <div style="display: flex; justify-content: center; gap: 8px; margin-top: 50px; flex-wrap: wrap;">
+        <button class="btn-icon"><i class="fas fa-chevron-left"></i></button>
+        <button class="btn-icon" style="background: var(--accent-primary); color: white;">1</button>
+        <button class="btn-icon">2</button>
+        <button class="btn-icon">3</button>
+        <button class="btn-icon">4</button>
+        <button class="btn-icon">5</button>
+        <button class="btn-icon"><i class="fas fa-chevron-right"></i></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-logo">Movie<span>Base</span></div>
+          <p class="footer-desc">Your premium destination for discovering movies, TV shows, and entertainment.</p>
+          <div class="footer-social">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="movies.html">Movies</a></li>
+            <li><a href="tvshows.html">TV Shows</a></li>
+            <li><a href="index.html#genres">Genres</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Account</h4>
+          <ul>
+            <li><a href="login.html">Login</a></li>
+            <li><a href="signup.html">Sign Up</a></li>
+            <li><a href="watchlist.html">Watchlist</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Support</h4>
+          <ul>
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Contact</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 MovieBase. All rights reserved.</p>
+        <div class="footer-bottom-links">
+          <a href="#">Privacy</a><a href="#">Terms</a><a href="#">Cookies</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+      navbar.classList.toggle('scrolled', window.scrollY > 50);
+    });
+    document.getElementById('mobileToggle').addEventListener('click', () => {
+      document.getElementById('navMenu').classList.toggle('active');
+    });
+  </script>
+</body>
+</html>
